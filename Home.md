@@ -17,6 +17,7 @@ Nano17 FT15360
 
 #### TODO()
 
+* Take in a transformation and also publish the transformed data
 * Move the typdefs to code file
 * In config, include<cisstVector.h> should not be included. Include only the necessary cisstVector
 * Safety Threshold
