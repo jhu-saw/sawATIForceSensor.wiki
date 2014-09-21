@@ -1,10 +1,6 @@
 Welcome to the sawATIForceSensor wiki!
 
-### How to Connect
-* Static IP Mode : If not connected to dhcp network, change the ip address of your computer to 192.168.1.xxx; subnet 255.255.255.0. 
-   * FT can be accessed at 192.168.0.1
-* Mode 2 : If connected to dhcp
-
+####  Force Sensor Connection
 
 **Setup with Router** 
 * Dependency: 
@@ -33,6 +29,10 @@ Welcome to the sawATIForceSensor wiki!
   * Plug it back in
   * Browser : 192.168.1.8 (or whatever IP is assigned to the force sensor)
   * Check if the Net FT Force sensor page is being displayed
+
+**References**
+  * http://www.ati-ia.com/app_content/documents/9610-05-1022%20Quick%20Start.pdf
+  * http://www.ati-ia.com/app_content/documents/9610-05-1022.pdf 
 
 #### 3D Model   
 http://productpage.3dpublisher.net/3dproductpage/QSvalidlogin.asp?GUID=1181333597524
