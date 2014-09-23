@@ -2,6 +2,17 @@ Welcome to the sawATIForceSensor wiki!
 
 ####  Force Sensor Connection
 
+**Switch ONLY**   
+* Dependency: 
+  * Switch: with POE port 
+  * PC: control PC talking to force sensor
+* Set force sensor Switch value to 0110110100 (Default)
+* Set PC's network card to use manual IP 
+  * IP: 192.168.1.XX
+  * Subnet: 255.255.255.0 
+* Connect force sensor and IP to switch
+* Browser: Open 192.168.1.1 to connect to force sensor
+
 **Setup with Router** 
 * Dependency: 
   * Router: optionally connected to Hopkins network
