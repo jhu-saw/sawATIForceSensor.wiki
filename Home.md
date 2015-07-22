@@ -4,7 +4,7 @@ Welcome to the sawATIForceSensor wiki!
 1. Reading from ATI Net FT - sawATIForceSensorExample -c \<config-file\>
 2. Reading from Custom udp port - sawATIForceSensorExample -c \<config-file\> -p \<port-number\>
    * Receive 6 doubles(FT) and 1 int(error value)
-   * **Only Available in level branch**
+   * **Only Available in devel branch**
 
 
 ####  Force Sensor Connection
