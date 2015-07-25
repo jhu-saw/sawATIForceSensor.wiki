@@ -3,7 +3,7 @@ Welcome to the sawATIForceSensor wiki!
 ### How To Run : 
 1. Reading from ATI Net FT - sawATIForceSensorExample -c \<config-file\>
 2. Reading from Custom udp port - sawATIForceSensorExample -c \<config-file\> -p \<port-number\>
-   * Receive 6 doubles(FT) and 2 ints(saturation,erro)
+   * Receive 6 doubles(FT) and 2 ints(saturation,error)
    * **Only Available in devel branch**
 
 
